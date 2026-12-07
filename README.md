@@ -156,6 +156,8 @@ Copy `.env.example` to `.env.local` and set `DATA_DIR` (persistent JSON + media 
 Vercel auto-detects Next.js and uses `npm run build`. Set `APP_URL` in the Vercel
 project only when using a custom production domain; otherwise enable Vercel system
 environment variables so the project production URL is used automatically. Vercel
-functions do not provide persistent local storage, so JSON-backed CMS edits and
-enquiry/analytics writes need an external persistent data store before relying on
-them in production.
+On Vercel, the bundled JSON content is copied to the function's writable temporary
+directory at runtime so public pages can render. That filesystem is ephemeral and
+per instance: CMS edits, enquiries, analytics and uploaded local media are not
+durable or shared between function instances. Connect a persistent external data
+store before relying on those features in production.

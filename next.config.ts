@@ -13,6 +13,26 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [88, 90],
   },
+  outputFileTracingIncludes: {
+    '/*': [
+      './data-store/settings/*.json',
+      './data-store/pages/*.json',
+      './data-store/content/*.json',
+      './data-store/gallery/*.json',
+      './data-store/blogs/*.json',
+      './data-store/seo/*.json',
+    ],
+  },
+  outputFileTracingExcludes: {
+    '/*': [
+      './data-store/admin/**/*',
+      './data-store/analytics/**/*',
+      './data-store/backups/**/*',
+      './data-store/enquiries/**/*',
+      './data-store/media/**/*',
+      './data-store/system/**/*',
+    ],
+  },
   async headers() {
     return [
       {

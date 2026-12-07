@@ -1,5 +1,6 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { z } from 'zod';
 import { getConfiguredSiteUrl, SITE_HOST, SITE_URL } from '@/config/site';
@@ -51,11 +52,32 @@ const MaintenanceLockSchema = z.object({
   startedAt: z.string().optional(),
 });
 
+const VERCEL_SEED_FILES = [
+  'settings/business.json',
+  'settings/contact.json',
+  'pages/content.json',
+  'content/venues.json',
+  'content/events.json',
+  'content/facilities.json',
+  'content/faqs.json',
+  'content/testimonials.json',
+  'gallery/media.json',
+  'blogs/posts.json',
+  'seo/settings.json',
+];
+
+function isVercelRuntime(): boolean {
+  return process.env.VERCEL === '1' || process.env.VERCEL === 'true';
+}
+
 export function getDataDir(): string {
   const configured = process.env.DATA_DIR?.trim();
+  const deployment = process.env.VERCEL_URL?.replace(/[^a-zA-Z0-9._-]/g, '_') || 'production';
   const base = configured
     ? path.resolve(configured)
-    : path.resolve(process.cwd(), 'data-store');
+    : isVercelRuntime()
+      ? path.join(os.tmpdir(), 'dev-palace-data', deployment)
+      : path.resolve(process.cwd(), 'data-store');
   const forbiddenRoots = [
     path.resolve(process.cwd(), 'public'),
     path.resolve(process.cwd(), 'dist'),
@@ -2231,6 +2253,15 @@ export async function ensureDataStoreInitialized(): Promise<void> {
     initializedPromise = (async () => {
       const baseDir = getDataDir();
       await fs.promises.mkdir(baseDir, { recursive: true });
+      if (isVercelRuntime() && !process.env.DATA_DIR?.trim()) {
+        for (const relativePath of VERCEL_SEED_FILES) {
+          const sourcePath = path.resolve(process.cwd(), 'data-store', relativePath);
+          const targetPath = resolveSafeDataPath(relativePath);
+          if (fs.existsSync(targetPath)) continue;
+          await fs.promises.mkdir(path.dirname(targetPath), { recursive: true });
+          await fs.promises.copyFile(sourcePath, targetPath);
+        }
+      }
       const seed = createInitialData();
 
       const ensureFile = async <T>(relPath: string, schema: z.ZodType<T>, initialValue: T) => {

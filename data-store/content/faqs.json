@@ -1,0 +1,72 @@
+[
+  {
+    "id": "faq-booking",
+    "question": "Does submitting the online form confirm my booking at Dev Palace?",
+    "answer": "No. Submitting the website form sends an event enquiry to the Dev Palace team. Date availability, venue suitability, and booking confirmation are handled directly after speaking with the management.",
+    "published": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "faq-location",
+    "question": "Where is Dev Palace located in Khorabar, Gorakhpur?",
+    "answer": "Dev Palace is a banquet hall near Sanskriti Public School & Engineering College at Rampur Tiraha, Khorabar, Gorakhpur, Uttar Pradesh. Families can call 099-368-93530 or open the Khorabar Google Maps directions link before visiting.",
+    "published": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "faq-khorabar-directions",
+    "question": "How easy is it for outstation wedding guests to reach Rampur Tiraha, Khorabar?",
+    "answer": "The venue sits near Sanskriti Public School & Engineering College at Rampur Tiraha in Khorabar, a recognisable landmark on the Deoria Road / Engineering College corridor in Gorakhpur. Share the landmark with drivers and visiting relatives instead of relying on a pin alone.",
+    "published": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "faq-heritage-events",
+    "question": "How long has Dev Palace been hosting weddings and family celebrations?",
+    "answer": "Established in 2005, Dev Palace has hosted weddings, marriage receptions, Haldi mornings, Mehndi gatherings, Sangeet nights, birthdays and anniversary dinners for families across Khorabar and Gorakhpur.",
+    "published": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "faq-functions",
+    "question": "Which functions can be hosted at Dev Palace — wedding, Haldi, Mehndi, Sangeet or birthday?",
+    "answer": "All of these. Dev Palace hosts weddings and marriage ceremonies, receptions, engagement or sagayi, Haldi, Mehndi, Sangeet nights, birthdays, anniversaries and family get-togethers at one Khorabar address. Share the functions you are planning and the team will suggest whether the AC hall, the open-air lawn or a combination suits your dates.",
+    "published": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "faq-spaces",
+    "question": "What is the difference between the AC banquet hall and the open-air lawn?",
+    "answer": "The air-conditioned banquet hall gives year-round comfort and works well for receptions, stage functions, dining and late-night pheras. The open-air celebration lawn gives the baraat, daytime Haldi and Mehndi functions room to breathe. Both are shown during a walkthrough before you decide.",
+    "published": true,
+    "sortOrder": 6
+  },
+  {
+    "id": "faq-season",
+    "question": "Should we choose the AC hall or the lawn for a summer wedding in Gorakhpur?",
+    "answer": "For a Gorakhpur summer, the air-conditioned hall is the safer base for elder seating, long dinners and late-night rituals, while the lawn can still be used for the baraat arrival or photographs in the cooler hours. The team reviews the season, timing and guest count with you for your specific date.",
+    "published": true,
+    "sortOrder": 7
+  },
+  {
+    "id": "faq-hall-lawn",
+    "question": "Can we use the hall and the lawn together for one function?",
+    "answer": "Many families use the lawn for arrival, photographs or the pheras and the air-conditioned hall for dining or late-night rituals. Tell the team your ritual sequence and approximate guest count, and they will confirm whether the combination is workable for your date.",
+    "published": true,
+    "sortOrder": 8
+  },
+  {
+    "id": "faq-advance",
+    "question": "How early should we enquire about a wedding date in Gorakhpur?",
+    "answer": "Enquire as soon as your family has two or three possible dates, especially for wedding and Sangeet season evenings. An early enquiry leaves room to review the hall and lawn, plan the dinner flow and confirm arrangements with management; the website form alone does not hold a date.",
+    "published": true,
+    "sortOrder": 9
+  },
+  {
+    "id": "faq-services",
+    "question": "Are decoration, catering, or pricing packages listed online?",
+    "answer": "Because family celebrations vary widely in format and requirements, decoration, catering, guest capacity and commercial terms are discussed directly during your enquiry and walkthrough rather than sold as fixed online packages. Ask for everything in writing before confirming a date.",
+    "published": true,
+    "sortOrder": 10
+  }
+]

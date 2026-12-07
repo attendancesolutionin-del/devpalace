@@ -1,0 +1,393 @@
+[
+  {
+    "id": "event-wedding",
+    "slug": "wedding-venue-in-gorakhpur",
+    "title": "Weddings & Marriage Ceremonies",
+    "themeKey": "wedding",
+    "summary": "Host baraat welcomes, jaimala evenings, family wedding feasts, and sacred late-night pheras in a dignified Gorakhpur setting.",
+    "description": "Dev Palace welcomes families planning wedding ceremonies and marriage celebrations in Gorakhpur. Whether you prefer the comfort of an air-conditioned indoor hall or the expanse of an open-air setting, submit an enquiry with your preferred wedding dates to discuss venue suitability directly with owner Alok Singh and team.",
+    "highlights": [
+      "Indoor AC hall and open-air lawn options",
+      "Dedicated venue walkthroughs prior to confirmation",
+      "Direct coordination with the venue management"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Baraat Arrival & Welcome",
+        "title": "Dignified Procession & Family Assembly",
+        "description": "Welcoming entry zone near Rampur Tiraha giving relatives, elders, and travelling guests calm space to gather prior to ceremonial proceedings.",
+        "spaceFit": "Open-Air Celebration Lawn / Main Arrival Courtyard"
+      },
+      {
+        "phase": "02 · Jaimala & Stage Exchange",
+        "title": "Luminous Stage Focal Point",
+        "description": "Spacious sightlines structured for floral varmala backdrops, family group photographs, and comfortable front-row elder seating.",
+        "spaceFit": "Air-Conditioned Hall Stage or Open Lawn Stage"
+      },
+      {
+        "phase": "03 · Wedding Feast & Hospitality",
+        "title": "Unhurried Multi-Zone Dining Flow",
+        "description": "Separated dining movement keeping buffet counters, family elders, and dessert seating well spaced throughout the evening.",
+        "spaceFit": "Dedicated Banquet Dining Layout"
+      },
+      {
+        "phase": "04 · Sacred Mandap & Pheras",
+        "title": "Serene Late-Night Havan Setting",
+        "description": "Climate-sheltered indoor hall comfort or tranquil open-sky mandap arrangement for immediate family rituals through the night.",
+        "spaceFit": "Air-Conditioned Hall (All-Season Late-Night Comfort)"
+      }
+    ],
+    "imageId": "media-hall-aisle-opulent",
+    "heroImageId": "media-wedding-mandap",
+    "dedicatedPath": "/wedding-venue-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "confirmed",
+    "sortOrder": 1,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1,
+    "seoKeywords": [
+      "wedding venue in Gorakhpur",
+      "marriage hall in Gorakhpur",
+      "wedding banquet hall Gorakhpur",
+      "baraat welcome venue Khorabar",
+      "jaimala and pheras venue Gorakhpur",
+      "AC wedding hall near Rampur Tiraha"
+    ]
+  },
+  {
+    "id": "event-haldi",
+    "slug": "haldi-ceremony-in-gorakhpur",
+    "title": "Haldi & Sunlit Morning Rituals",
+    "themeKey": "haldi",
+    "summary": "Warm, sunlit daytime venue settings tailored for marigold-draped Haldi mornings and joyful family blessings.",
+    "description": "Bright morning rituals deserve an uncluttered, sunlit venue illuminated by warm turmeric tones, fresh genda phool garlands, and brass urlis. Enquire with Dev Palace to explore daytime availability, courtyard circle seating, and cool indoor respite options for elders.",
+    "highlights": [
+      "Morning & midday celebration windows suited to daylight rituals",
+      "Open-air sunlight courtyard with adjacent air-conditioned respite",
+      "Convenient Rampur Tiraha location for close family arrival"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Morning Courtyard Setup",
+        "title": "Genda Phool & Hammered Brass Ambiance",
+        "description": "Open daylight layout suited for fresh marigold garlands, floral brass urlis, and colorful morning seating.",
+        "spaceFit": "Open-Air Celebration Lawn / Courtyard"
+      },
+      {
+        "phase": "02 · Circle Rituals & Blessings",
+        "title": "Intimate Elder & Cousin Seating Ring",
+        "description": "Uncluttered center seating allowing family members to gather closely around the bride or groom for folk songs and haldi blessings.",
+        "spaceFit": "Open-Air Courtyard Pavilion"
+      },
+      {
+        "phase": "03 · Midday Cooling & Refreshments",
+        "title": "Shaded Indoor Comfort After Rituals",
+        "description": "Smooth transition into the indoor air-conditioned banquet hall for midday refreshments and relaxed family lunch.",
+        "spaceFit": "Adjacent Air-Conditioned Banquet Hall"
+      }
+    ],
+    "imageId": "media-garland-welcome",
+    "heroImageId": "media-haldi-courtyard",
+    "dedicatedPath": "/haldi-ceremony-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 2,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1,
+    "seoKeywords": [
+      "Haldi ceremony venue in Gorakhpur",
+      "Haldi decoration lawn Gorakhpur",
+      "daytime Haldi function hall Khorabar",
+      "Haldi ceremony near Rampur Tiraha",
+      "open-air lawn for Haldi Gorakhpur"
+    ]
+  },
+  {
+    "id": "event-mehndi",
+    "slug": "mehndi-ceremony-in-gorakhpur",
+    "title": "Mehndi & Botanical Courtyard Gatherings",
+    "themeKey": "mehndi",
+    "summary": "Unhurried emerald garden afternoons with comfortable seating clusters for henna artists, folk music, and family conversations.",
+    "description": "Host an inviting Mehndi celebration framed in lush botanical greens, jasmine vines, and antique gold details. With natural afternoon light for henna artistry and relaxed seating for elders and cousins, contact Dev Palace to check dates for your daytime celebration.",
+    "highlights": [
+      "Bright afternoon light designed for henna artistry",
+      "Flexible lounge seating clusters for elders and friends",
+      "Smooth movement across shaded lawns and indoor AC hall access"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Botanical Arrival",
+        "title": "Jasmine Vine Courtyard Welcome",
+        "description": "Serene emerald-and-ivory seating layout welcoming relatives into a breezy daytime garden setting.",
+        "spaceFit": "Open-Air Lawn / Shaded Courtyard"
+      },
+      {
+        "phase": "02 · Henna Artistry Lounge",
+        "title": "Even Daylight & Artist Comfort",
+        "description": "Well-spaced diwan clusters positioned for clear daylight, comfortable artist posture, and relaxed conversation.",
+        "spaceFit": "Shaded Lawn Pavilion or Indoor Hall"
+      },
+      {
+        "phase": "03 · Evening Tea & Folk Songs",
+        "title": "Acoustic Family Gathering Space",
+        "description": "Easy layout for dholki circle singing, light refreshments, and afternoon family photographs before dusk.",
+        "spaceFit": "Open-Air Grounds / Adjacent Hall"
+      }
+    ],
+    "imageId": "media-pavilion-gathering",
+    "heroImageId": "media-mehndi-lounge",
+    "dedicatedPath": "/mehndi-ceremony-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 3,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1,
+    "seoKeywords": [
+      "Mehndi ceremony venue in Gorakhpur",
+      "Mehndi function hall Khorabar",
+      "Mehndi lawn venue Gorakhpur",
+      "afternoon Mehndi gathering venue",
+      "Mehndi ceremony near Sanskriti Public School"
+    ]
+  },
+  {
+    "id": "event-sangeet",
+    "slug": "sangeet-night-in-gorakhpur",
+    "title": "Sangeet Night & Musical Celebrations",
+    "themeKey": "sangeet",
+    "summary": "Atmospheric midnight royal plum evenings illuminated by brass jhoomar lighting, central performance stages, and family celebration.",
+    "description": "Transform evening celebrations into a radiant Sangeet gala with rich twilight acoustics, warm champagne candlelight, and unobstructed choreography stage sightlines. Share your preferred Sangeet date with Dev Palace to coordinate indoor AC hall staging or open-sky lighting.",
+    "highlights": [
+      "Central performance stage orientation with clear elder seating views",
+      "Atmospheric evening lighting suited for jhoomar & spotlight settings",
+      "Indoor temperature-controlled hall comfort through late-evening dances"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Twilight Lounge Arrival",
+        "title": "Candlelit & Brass Jhoomar Welcome",
+        "description": "Rich evening ambiance with cocktail round seating where families settle in comfortably before performances open.",
+        "spaceFit": "Air-Conditioned Banquet Hall Foyer"
+      },
+      {
+        "phase": "02 · Main Stage Performances",
+        "title": "Choreography Floor & Clear Sightlines",
+        "description": "Unobstructed central dance floor framing choreographed family performances under focused jhoomar spotlights.",
+        "spaceFit": "Air-Conditioned Banquet Hall Stage"
+      },
+      {
+        "phase": "03 · Celebratory Gala Supper",
+        "title": "Unhurried Late-Evening Hospitality",
+        "description": "Dedicated dining arrangement supporting relaxed family mingling and dinner after the musical showcase.",
+        "spaceFit": "Banquet Dining Wing / Open-Air Option"
+      }
+    ],
+    "imageId": "media-dj-setup",
+    "heroImageId": "media-sangeet-twilight",
+    "dedicatedPath": "/sangeet-night-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 4,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1,
+    "seoKeywords": [
+      "Sangeet night venue in Gorakhpur",
+      "Sangeet party hall Khorabar",
+      "DJ and stage venue for Sangeet Gorakhpur",
+      "evening Sangeet function venue",
+      "Sangeet dinner venue near Rampur Tiraha"
+    ]
+  },
+  {
+    "id": "event-birthday",
+    "slug": "birthday-party-venue-in-gorakhpur",
+    "title": "Birthday Parties & Family Milestones",
+    "themeKey": "birthday",
+    "summary": "Celebrate milestone birthdays, naming gatherings, and warm family dinners in a clean, welcoming banquet hall.",
+    "description": "From first birthdays to milestone family dinners, Dev Palace provides a hospitable venue in Gorakhpur where relatives and friends can gather comfortably. Share your preferred date and approximate guest count to check venue availability.",
+    "highlights": [
+      "Suitable for daytime lunches and evening celebrations",
+      "Indoor hall comfort for guests of all ages",
+      "Simple enquiry process with direct venue confirmation"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Guest Arrival",
+        "title": "Warm Welcome & Seating Comfort",
+        "description": "Easy indoor seating for elders, parents, and children with clean sightlines across the celebration space.",
+        "spaceFit": "Air-Conditioned Banquet Hall"
+      },
+      {
+        "phase": "02 · Cake & Family Moments",
+        "title": "Central Stage & Photo Area",
+        "description": "Flexible floor orientation for family speeches, cake cutting, and unhurried group photographs.",
+        "spaceFit": "Indoor Banquet Hall"
+      },
+      {
+        "phase": "03 · Family Dinner",
+        "title": "Unhurried Dining Experience",
+        "description": "Thoughtful layout separating dining movement from main seating so guests dine comfortably.",
+        "spaceFit": "Indoor Hall / Lawn Option"
+      }
+    ],
+    "imageId": "media-night-pavilion",
+    "heroImageId": "media-hero-hall",
+    "dedicatedPath": "/birthday-party-venue-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "confirmed",
+    "sortOrder": 5,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1,
+    "seoKeywords": [
+      "birthday party venue in Gorakhpur",
+      "birthday party hall Khorabar",
+      "kids birthday celebration venue Gorakhpur",
+      "small party hall near Rampur Tiraha",
+      "birthday dinner hall in Gorakhpur"
+    ]
+  },
+  {
+    "id": "event-anniversary",
+    "slug": "anniversary-party-venue-in-gorakhpur",
+    "title": "Anniversary Parties & Family Milestones",
+    "themeKey": "anniversary",
+    "summary": "Marriage anniversaries, silver and golden milestones, and family dinners hosted in an air-conditioned hall with an open lawn for the evening.",
+    "description": "A marriage anniversary usually brings the family back to one table after years. Dev Palace hosts these evenings in an air-conditioned hall for the cake, the speeches and the meal, with the open lawn available for photographs and greeting. Share the milestone, your date and the approximate guest count to check availability directly with the venue team.",
+    "highlights": [
+      "Indoor hall for cake cutting, speeches and seated dining",
+      "Open lawn for family photographs and evening greeting",
+      "One address near Rampur Tiraha for relatives travelling in"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Family Welcome",
+        "title": "A calm entry for relatives arriving together",
+        "description": "Arriving families are greeted in the entry area before moving to the hall, so the greeting does not block the doorway.",
+        "spaceFit": "Main Arrival Area / Hall Foyer"
+      },
+      {
+        "phase": "02 · Cake, Garland & Speeches",
+        "title": "A simple backdrop for the milestone moment",
+        "description": "The cake table and couple seating are placed with a clean backdrop and space for children and grandchildren to step in for photographs.",
+        "spaceFit": "Air-Conditioned Hall Stage"
+      },
+      {
+        "phase": "03 · Anniversary Dinner",
+        "title": "An unhurried meal for every generation",
+        "description": "Dining is laid out so buffet movement, elder seating and dessert service stay apart during the evening.",
+        "spaceFit": "Dedicated Banquet Dining Layout"
+      }
+    ],
+    "imageId": "media-anniversary-cake",
+    "heroImageId": "media-hero-hall",
+    "dedicatedPath": "/anniversary-party-venue-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 6,
+    "updatedAt": "2026-12-07T08:39:41.191Z",
+    "revision": 1,
+    "seoKeywords": [
+      "anniversary party venue in Gorakhpur",
+      "marriage anniversary hall Khorabar",
+      "anniversary dinner venue Gorakhpur",
+      "family celebration hall near Rampur Tiraha",
+      "anniversary party lawn Gorakhpur"
+    ]
+  },
+  {
+    "id": "event-engagement",
+    "slug": "sagayi-engagement-venue-in-gorakhpur",
+    "title": "Engagement & Sagayi Ceremonies",
+    "themeKey": "engagement",
+    "summary": "Ring ceremonies, sagayi and roka gatherings hosted with a comfortable hall for elders and a lawn for the family photographs.",
+    "description": "An engagement is usually a shorter function than a wedding, but it carries a lot of family weight. Dev Palace offers an air-conditioned hall for the ring exchange, blessings and meal, and an open lawn for arrival photographs and casual meeting. Share your preferred date and approximate guest count to check availability for your sagayi directly with the team.",
+    "highlights": [
+      "Ring ceremony seating with clear sightlines for elders",
+      "Gentle lighting and a simple stage for engagement photographs",
+      "One venue for both families to meet near Rampur Tiraha"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Both Families Arrive",
+        "title": "A welcome that gives everyone time",
+        "description": "Entry and seating are planned so both families can meet comfortably before the ring ceremony begins, without crowding the stage.",
+        "spaceFit": "Main Arrival Area / Hall"
+      },
+      {
+        "phase": "02 · Ring Exchange & Blessings",
+        "title": "An intimate centre for the ceremony",
+        "description": "The stage is kept simple and open so the couple, the elders and the photographer all have room during the ring exchange.",
+        "spaceFit": "Air-Conditioned Hall Stage"
+      },
+      {
+        "phase": "03 · Sagayi Lunch or Dinner",
+        "title": "A meal that keeps the gathering together",
+        "description": "Dining is arranged so that both families can sit, greet and eat without the buffet line cutting through the seating.",
+        "spaceFit": "Banquet Dining Area / Lawn Option"
+      }
+    ],
+    "imageId": "media-floral-arch-aisle",
+    "heroImageId": "media-mehndi-lounge",
+    "dedicatedPath": "/sagayi-engagement-venue-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 7,
+    "updatedAt": "2026-12-07T08:39:41.191Z",
+    "revision": 1,
+    "seoKeywords": [
+      "engagement venue in Gorakhpur",
+      "sagayi ceremony hall Khorabar",
+      "ring ceremony venue Gorakhpur",
+      "engagement party hall near Rampur Tiraha",
+      "sagai function lawn in Gorakhpur"
+    ]
+  },
+  {
+    "id": "event-party",
+    "slug": "party-hall-in-gorakhpur",
+    "title": "Parties & Get-Togethers",
+    "themeKey": "party",
+    "summary": "Kitty parties, reunion dinners, farewells and family get-togethers hosted in an air-conditioned hall or on the open lawn.",
+    "description": "Not every booking needs a full wedding programme. Dev Palace also hosts quieter bookings — kitty parties, reunions, farewell dinners and family get-togethers — where the main requirement is a comfortable room, a clean dining route and enough time to talk. Share the format, date and approximate guest count so the team can suggest the hall or the lawn.",
+    "highlights": [
+      "Smaller gatherings without a stage-heavy layout",
+      "Seated dinner or casual buffet discussed for your group",
+      "Dev Palace operates as a banquet venue — timings are confirmed directly"
+    ],
+    "ceremonyFlow": [
+      {
+        "phase": "01 · Arrival & Mingling",
+        "title": "Open space before the programme starts",
+        "description": "Guests settle in a lounge-style layout first, so the room does not feel like a formal function from the first minute.",
+        "spaceFit": "Hall Foyer / Open-Air Lawn"
+      },
+      {
+        "phase": "02 · Programme or Games",
+        "title": "A centre that can be set up or cleared",
+        "description": "Games, small performances or a short celebration get a flexible centre, arranged for your format rather than a fixed stage.",
+        "spaceFit": "Air-Conditioned Banquet Hall"
+      },
+      {
+        "phase": "03 · Dinner & Farewell",
+        "title": "A dining route that keeps conversations going",
+        "description": "Dinner is served with space between the buffet and the seating, so guests can move, refill and return to their table.",
+        "spaceFit": "Banquet Dining Area"
+      }
+    ],
+    "imageId": "media-night-buffet-counter",
+    "heroImageId": "media-sangeet-twilight",
+    "dedicatedPath": "/party-hall-in-gorakhpur",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 8,
+    "updatedAt": "2026-12-07T08:39:41.191Z",
+    "revision": 1,
+    "seoKeywords": [
+      "party hall in Gorakhpur",
+      "party venue in Khorabar",
+      "family get-together hall Gorakhpur",
+      "small function hall near Rampur Tiraha",
+      "reception and party venue Gorakhpur"
+    ]
+  }
+]

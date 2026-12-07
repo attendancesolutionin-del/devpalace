@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fac-ac-space",
+    "title": "Air-Conditioned Hall Option",
+    "description": "Climate-controlled indoor banquet environment for year-round comfort (confirm details with venue).",
+    "category": "comfort",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 1
+  },
+  {
+    "id": "fac-open-air",
+    "title": "Open-Air Lawn Option",
+    "description": "Outdoor celebration grounds suitable for evening receptions and daytime rituals (confirm details with venue).",
+    "category": "space",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 2
+  },
+  {
+    "id": "fac-landmark",
+    "title": "Khorabar & Deoria Road Landmark Access",
+    "description": "Situated near Sanskriti Public School & Engineering College, Rampur Tiraha, Khorabar, Gorakhpur for straightforward guest arrival.",
+    "category": "access",
+    "published": true,
+    "verificationStatus": "confirmed",
+    "sortOrder": 3
+  },
+  {
+    "id": "fac-walkthrough",
+    "title": "In-Person Venue Walkthroughs",
+    "description": "Prospective families can schedule a site visit after submitting a date enquiry.",
+    "category": "hospitality",
+    "published": true,
+    "verificationStatus": "confirmed",
+    "sortOrder": 4
+  }
+]

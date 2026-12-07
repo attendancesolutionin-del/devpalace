@@ -1,0 +1,48 @@
+[
+  {
+    "id": "space-ac-hall",
+    "slug": "ac-banquet-hall",
+    "name": "Air-Conditioned Banquet Hall",
+    "category": "ac-hall",
+    "tagline": "Indoor temperature-controlled celebration space",
+    "shortDescription": "An enclosed air-conditioned banquet setting in Gorakhpur suited for receptions, family ceremonies, and formal gatherings.",
+    "description": "Designed for comfort across summer afternoons and winter evenings, the Air-Conditioned Banquet Hall provides a dedicated indoor venue for family celebrations, wedding ceremonies, and milestone dinners. Exact guest capacity, seating layouts, and date availability are shared directly by the Dev Palace team upon enquiry.",
+    "capacityNote": "Guest capacity confirmed by venue team on enquiry",
+    "dimensionsNote": "",
+    "features": [
+      "Climate-controlled indoor hall environment",
+      "Flexible seating and stage orientation",
+      "Dedicated family & guest entry flow"
+    ],
+    "imageId": "media-hall-celebration",
+    "heroImageId": "media-hero-hall",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 1,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1
+  },
+  {
+    "id": "space-open-air",
+    "slug": "open-air-lawn",
+    "name": "Open-Air Celebration Lawn",
+    "category": "open-air",
+    "tagline": "Spacious outdoor grounds for evening ceremonies",
+    "shortDescription": "An open-air lawn venue suited for evening wedding functions, cultural gatherings, and family receptions under the sky.",
+    "description": "Our Open-Air Celebration Lawn offers natural breathing room for wedding processions, outdoor dining arrangements, and daytime ceremonies such as Haldi or Mehndi. Reach out with your preferred date and approximate guest list so the Dev Palace team can discuss space suitability.",
+    "capacityNote": "Guest capacity confirmed by venue team on enquiry",
+    "dimensionsNote": "",
+    "features": [
+      "Open-sky lawn setting for evening & daytime functions",
+      "Adaptable layout for ceremony & dining zones",
+      "Convenient Rampur Tiraha landmark access"
+    ],
+    "imageId": "media-celebration-canopy",
+    "heroImageId": "media-open-lawn",
+    "published": true,
+    "verificationStatus": "pending-verification",
+    "sortOrder": 2,
+    "updatedAt": "2026-12-04T10:42:00.000Z",
+    "revision": 1
+  }
+]

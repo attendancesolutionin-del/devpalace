@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "home": {
+    "heroEyebrow": "DEV PALACE · KHORABAR, GORAKHPUR · EST. 2005",
+    "heroHeadline": "A banquet hall and wedding venue in Gorakhpur for celebrations that feel like family.",
+    "heroSubheadline": "An air-conditioned banquet hall and open-air lawn in Khorabar, Gorakhpur for weddings, receptions and family milestones since 2005 — near Sanskriti Public School & Engineering College, Rampur Tiraha. Call or send an enquiry to check dates.",
+    "heroPrimaryCtaLabel": "Check date availability",
+    "heroSecondaryCtaLabel": "See the hall & lawn",
+    "heroImageId": "media-hero-hall",
+    "introEyebrow": "THE VENUE · SINCE 2005",
+    "introHeading": "A banquet hall and marriage hall in Gorakhpur, planned around your family",
+    "introBody": "Dev Palace is a banquet hall and wedding venue in Gorakhpur, located near Rampur Tiraha in Khorabar and serving families since 2005. Alongside the air-conditioned hall and open-air celebration lawn, our team keeps planning direct and practical: visit the venue, review both settings, discuss your preferred date, and confirm arrangements with management. We do not force families into fixed online packages; the details are decided during the walkthrough.",
+    "ctaBannerHeading": "Planning a celebration in Khorabar, Gorakhpur?",
+    "ctaBannerBody": "Share your preferred date, event type, and approximate guest count—or call 099-368-93530 to schedule a walkthrough near Rampur Tiraha.",
+    "showTestimonialsSection": false,
+    "showCateringSection": false
+  },
+  "about": {
+    "headline": "About Dev Palace — a banquet hall in Gorakhpur since 2005",
+    "lead": "Serving Khorabar & Gorakhpur families since 2005 near Rampur Tiraha, Uttar Pradesh.",
+    "storyParagraphs": [
+      "Established in 2005, Dev Palace is dedicated to providing a calm, welcoming banquet hall and open-air lawn for weddings, birthday parties, and milestone family gatherings in Gorakhpur. Situated near Sanskriti Public School & Engineering College at Rampur Tiraha in Khorabar, the venue offers an unmistakable landmark for local and visiting relatives alike.",
+      "Under the stewardship of owner Alok Singh, Dev Palace emphasizes transparent communication: families visit the premises, review indoor air-conditioned and open-air options firsthand, and confirm availability directly with the venue team."
+    ],
+    "hospitalityNote": "Dev Palace operates strictly as a banquet and celebration venue. All event specifications, date availability, and terms are confirmed personally by the owner."
+  },
+  "catering": {
+    "enabled": false,
+    "headline": "Catering & Dining Enquiries",
+    "description": "Catering preferences and dining arrangements can be discussed directly with the Dev Palace team once your preferred event date is reviewed.",
+    "notes": [
+      "Discuss dietary preferences directly during venue enquiry",
+      "Verified dining details published once confirmed by management"
+    ]
+  },
+  "legal": {
+    "privacyPolicyParagraphs": [
+      "Dev Palace collects the contact details you submit through the enquiry form — your name, phone number, optional email, preferred date, event type, space preference, approximate guest count and any notes — solely to respond to venue availability requests and coordinate site visits.",
+      "The website also stores a language preference cookie (dp_language) and an admin session cookie for the private management area. Public pages do not require an account, and the language cookie is used only to remember whether you chose English or Hindi.",
+      "We do not sell, rent, or publish visitor enquiry details. Enquiry records are retained securely for customer follow-up and can be removed upon direct request to the venue management.",
+      "Where an enquiry includes optional details about a family function, our team uses them only to answer availability and planning questions. We do not use enquiry details to send unrelated marketing.",
+      "To request access, correction, or removal of an enquiry, contact the venue team using the displayed phone number. We may need to verify the request before acting on it."
+    ],
+    "termsParagraphs": [
+      "Submitting an online enquiry on hollahagency.pro does not create a confirmed venue reservation, a guaranteed date, or a payment agreement.",
+      "All venue dates, guest capacities, permitted facilities, pricing, and booking terms are confirmed exclusively in writing or in person with Dev Palace management.",
+      "Website content and photographs explain the venue and celebration formats for general guidance. Photographs marked as illustrative previews are layout references, not confirmed décor or catering packages.",
+      "An enquiry does not create an exclusive hold. Families should wait for written confirmation from the venue before finalising vendors or informing guests of a date.",
+      "All website copy, photographs, and branding belong to Dev Palace and may not be copied for commercial use without permission.",
+      "These terms may be updated as venue arrangements evolve; the date shown indicates the latest revision."
+    ]
+  },
+  "updatedAt": "2026-12-04T12:34:12.767Z",
+  "images": {
+    "galleryHeroImageId": "",
+    "aboutHeroImageId": "",
+    "aboutSecondaryImageId": ""
+  }
+}

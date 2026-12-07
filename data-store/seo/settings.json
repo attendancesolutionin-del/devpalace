@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "revision": 5,
+  "siteUrl": "https://hollahagency.pro",
+  "defaultTitle": "DEV PALACE | Banquet Hall in Khorabar, Gorakhpur",
+  "defaultDescription": "DEV PALACE in Khorabar, Rampur Tiraha, Gorakhpur since 2005. Book AC banquet hall & open-air lawn for weddings, Haldi, Mehndi, Sangeet & family events.",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Banquet Hall & Wedding Venue in Gorakhpur | DEV PALACE",
+      "description": "Banquet hall & wedding venue in Gorakhpur at DEV PALACE, Khorabar: AC hall and open-air lawn for weddings, Haldi, Mehndi, Sangeet and birthdays.",
+      "noindex": false
+    },
+    {
+      "path": "/banquet-spaces",
+      "title": "AC Banquet Hall & Open-Air Lawn in Gorakhpur | DEV PALACE",
+      "description": "AC banquet hall and open-air lawn in Gorakhpur at DEV PALACE, Khorabar. Compare both settings for weddings, receptions, Haldi, Mehndi, Sangeet and birthdays.",
+      "noindex": false
+    },
+    {
+      "path": "/events",
+      "title": "Wedding & Event Venue in Gorakhpur | DEV PALACE",
+      "description": "Event venue in Gorakhpur for weddings, receptions, Haldi, Mehndi, Sangeet and birthdays. Explore DEV PALACE celebration setups in Khorabar, near Rampur Tiraha.",
+      "noindex": false
+    },
+    {
+      "path": "/wedding-venue-in-gorakhpur",
+      "title": "Wedding Venue & Marriage Hall in Gorakhpur | DEV PALACE",
+      "description": "Wedding venue and marriage hall in Gorakhpur at DEV PALACE, Khorabar: AC hall for jaimala and pheras, open-air lawn for baraat and dinner near Rampur Tiraha.",
+      "noindex": false
+    },
+    {
+      "path": "/haldi-ceremony-in-gorakhpur",
+      "title": "Haldi Ceremony Venue in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "Sunlit open-air courtyard & AC banquet hall in Khorabar, Rampur Tiraha, Gorakhpur for marigold-draped Haldi mornings at DEV PALACE. Enquire for dates.",
+      "noindex": false
+    },
+    {
+      "path": "/mehndi-ceremony-in-gorakhpur",
+      "title": "Mehndi Ceremony Venue in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "Botanical garden courtyard & shaded lounge seating in Khorabar, Gorakhpur for daytime Mehndi celebrations at DEV PALACE near Engineering College.",
+      "noindex": false
+    },
+    {
+      "path": "/sangeet-night-in-gorakhpur",
+      "title": "Sangeet Night Venue in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "Host musical Sangeet nights & stage galas under warm lighting at DEV PALACE near Rampur Tiraha, Khorabar, Gorakhpur. Enquire for AC hall dates.",
+      "noindex": false
+    },
+    {
+      "path": "/birthday-party-venue-in-gorakhpur",
+      "title": "Birthday Party Hall in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "Celebrate milestone birthdays & family dinners at DEV PALACE, Rampur Tiraha, Khorabar, Gorakhpur. Check AC banquet hall & lawn availability.",
+      "noindex": false
+    },
+    {
+      "path": "/gallery",
+      "title": "Banquet Hall Photos in Gorakhpur | DEV PALACE Gallery",
+      "description": "Preview AC banquet hall photos, open-air lawn pictures and real ceremony setups at DEV PALACE near Rampur Tiraha, Khorabar, Gorakhpur.",
+      "noindex": false
+    },
+    {
+      "path": "/about",
+      "title": "About DEV PALACE | Banquet Hall in Gorakhpur Since 2005",
+      "description": "Learn about DEV PALACE, serving Khorabar & Gorakhpur families since 2005 near Sanskriti Public School & Engineering College, Rampur Tiraha.",
+      "noindex": false
+    },
+    {
+      "path": "/facilities",
+      "title": "AC Banquet Hall Facilities in Gorakhpur | DEV PALACE",
+      "description": "Review AC banquet hall comfort, open-air lawn access, walkthrough scheduling and directions to DEV PALACE near Rampur Tiraha, Khorabar, Gorakhpur.",
+      "noindex": false
+    },
+    {
+      "path": "/contact",
+      "title": "Contact & Directions | DEV PALACE Khorabar, Gorakhpur",
+      "description": "Call 099-368-93530 or get directions to DEV PALACE banquet hall near Sanskriti Public School & Engineering College, Rampur Tiraha, Khorabar, Gorakhpur.",
+      "noindex": false
+    },
+    {
+      "path": "/book-now",
+      "title": "Book a Banquet Hall in Gorakhpur | Date Enquiry",
+      "description": "Send an event enquiry or call 099-368-93530 to check wedding, Haldi, Mehndi and Sangeet dates at DEV PALACE banquet hall, Khorabar, Gorakhpur.",
+      "noindex": false
+    },
+    {
+      "path": "/blog",
+      "title": "Wedding & Banquet Planning Guide Gorakhpur | DEV PALACE",
+      "description": "Practical banquet hall checklists, wedding venue guidance and hall-vs-lawn planning notes for families in Khorabar and Gorakhpur.",
+      "noindex": false
+    },
+    {
+      "path": "/thank-you",
+      "title": "Enquiry Received | DEV PALACE Khorabar, Gorakhpur",
+      "description": "Thank you for contacting DEV PALACE in Khorabar, Gorakhpur.",
+      "noindex": true
+    },
+    {
+      "path": "/catering",
+      "title": "Catering Enquiries for Banquet Events | DEV PALACE Gorakhpur",
+      "description": "How to discuss catering and dining arrangements for a wedding or family function at DEV PALACE in Khorabar, Gorakhpur.",
+      "noindex": true
+    },
+    {
+      "path": "/banquet-hall-in-khorabar-gorakhpur",
+      "title": "Banquet Hall in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "A local guide to DEV PALACE banquet hall at Rampur Tiraha, Khorabar, Gorakhpur: access, venue formats, directions and answers for planning families.",
+      "noindex": false
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy | DEV PALACE Banquet Hall Gorakhpur",
+      "description": "How DEV PALACE in Khorabar, Gorakhpur handles enquiry details submitted through the website, and how families can request updates or deletion.",
+      "noindex": false
+    },
+    {
+      "path": "/terms-and-conditions",
+      "title": "Terms & Conditions | DEV PALACE Banquet Hall Gorakhpur",
+      "description": "Website use and venue enquiry terms for DEV PALACE in Khorabar, Rampur Tiraha, Gorakhpur, including how dates and arrangements are confirmed.",
+      "noindex": false
+    },
+    {
+      "path": "/anniversary-party-venue-in-gorakhpur",
+      "title": "Anniversary Party Venue in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "Celebrate a marriage anniversary or silver, golden milestone at DEV PALACE, Rampur Tiraha, Khorabar, Gorakhpur. Enquire about the AC hall and lawn.",
+      "noindex": false
+    },
+    {
+      "path": "/sagayi-engagement-venue-in-gorakhpur",
+      "title": "Engagement & Sagayi Venue | DEV PALACE, Gorakhpur",
+      "description": "Host a ring ceremony, sagayi or roka at DEV PALACE near Rampur Tiraha, Khorabar, Gorakhpur. AC hall seating and lawn photographs; check dates.",
+      "noindex": false
+    },
+    {
+      "path": "/party-hall-in-gorakhpur",
+      "title": "Party Hall in Khorabar, Gorakhpur | DEV PALACE",
+      "description": "Book a party hall in Gorakhpur for kitty parties, reunions and family get-togethers at DEV PALACE, Rampur Tiraha, Khorabar. Enquire about dates.",
+      "noindex": false
+    }
+  ],
+  "redirects": [],
+  "updatedAt": "2026-12-07T08:36:00.812Z"
+}

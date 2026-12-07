@@ -39,12 +39,21 @@ export const SITE_LANGUAGE = 'en-IN';
 export const SITE_LOCALE_OG = 'en_IN';
 
 /**
- * Canonical production origin for the website. Canonical tags, hreflang
- * alternates, Open Graph URLs, JSON-LD @id values, the sitemap and robots.txt
- * all resolve from the CMS siteUrl; this constant seeds that value and acts
- * as the runtime fallback when the CMS value is missing or unreadable.
+ * Canonical production origin for the website. APP_URL or Vercel's production
+ * URL overrides the CMS value; this constant is the final fallback.
  */
-export const SITE_URL = 'https://hollahagency.pro';
+export function getConfiguredSiteUrl(): string | null {
+  const configured =
+    process.env.APP_URL?.trim() || process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (!configured) return null;
+
+  const absolute = /^[a-z][a-z\d+.-]*:\/\//i.test(configured)
+    ? configured
+    : `https://${configured}`;
+  return new URL(absolute).origin;
+}
+
+export const SITE_URL = getConfiguredSiteUrl() ?? 'https://devpalace.vercel.app';
 
 /** Bare canonical host, used in human-readable copy (privacy, terms). */
-export const SITE_HOST = 'hollahagency.pro';
+export const SITE_HOST = new URL(SITE_URL).host;

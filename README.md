@@ -108,11 +108,9 @@ npm run lint     # tsc --noEmit
   pages; the disabled catering page returns a real 404 instead of a soft 200. A root
   `loading.tsx` is intentionally absent because its streaming fallback would flush a
   200 shell before `notFound()` or a redirect can set the response status
-- Canonical-host 301s in `next.config.ts`: `www.hollahagency.pro` and the legacy
-  `banquethallgorakhpur.in` domain permanently redirect to `https://hollahagency.pro`
-  so no duplicate host is ever indexed. CMS redirect rules are stored and
-  loop/chain-validated in the admin, but are not applied at request time yet (the
-  site is pre-launch, so legacy paths intentionally 404 instead of redirecting)
+- Canonical URLs use `APP_URL` when configured, otherwise Vercel's production
+  project URL, so metadata, sitemap and robots point to the deployed site. The
+  local fallback is `https://devpalace.vercel.app`.
 - Self-hosted `next/font` fonts (Cormorant Garamond, Manrope, JetBrains Mono) and
   dimensioned images to reduce layout shift
 
@@ -154,3 +152,10 @@ the page they were reading.
 
 Copy `.env.example` to `.env.local` and set `DATA_DIR` (persistent JSON + media storage),
 `ADMIN_PASSCODE`, `SESSION_SECRET`, and optionally the Supabase Storage credentials.
+
+Vercel auto-detects Next.js and uses `npm run build`. Set `APP_URL` in the Vercel
+project only when using a custom production domain; otherwise enable Vercel system
+environment variables so the project production URL is used automatically. Vercel
+functions do not provide persistent local storage, so JSON-backed CMS edits and
+enquiry/analytics writes need an external persistent data store before relying on
+them in production.

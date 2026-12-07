@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
-import { SITE_HOST, SITE_URL } from '@/config/site';
+import { getConfiguredSiteUrl, SITE_HOST, SITE_URL } from '@/config/site';
 import {
   AuditEventSchema,
   BlogPostSchema,
@@ -3220,7 +3220,7 @@ export async function getPublicBootstrap(): Promise<PublicSiteBootstrap> {
     testimonials,
     blogs,
     seo: {
-      siteUrl: seo.siteUrl,
+      siteUrl: getConfiguredSiteUrl() ?? seo.siteUrl,
       defaultTitle: seo.defaultTitle,
       defaultDescription: seo.defaultDescription,
       pages: seo.pages,

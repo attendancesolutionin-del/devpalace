@@ -2,9 +2,9 @@
 
 **Review date:** 29 November 2026  
 **Revision:** v2 — Expanded visual identity, page design, event theme and UI quality specification  
-**Project:** https://hollahagency.pro/  
+**Project:** Vercel production URL (`APP_URL` override supported)
 **Business:** DEV PALACE, Gorakhpur, Uttar Pradesh, India  
-**Deployment target:** Windows Server + IIS reverse proxy + Node.js  
+**Deployment target:** Vercel (Next.js)
 **Application data:** JSON files outside the deployment directory  
 **Media storage:** Supabase Storage only
 
@@ -1051,7 +1051,7 @@ The coding agent must work phase by phase. Do not send one instruction to create
 **Tasks**
 
 - Inspect the repository, framework, package manager, current routes, components, CSS, assets and current build scripts.
-- Crawl `https://hollahagency.pro/`; inventory current URLs, canonical tags, titles, H1s, status codes, sitemap, robots, internal links and images.
+- Crawl the configured production URL (`APP_URL` or Vercel's production URL); inventory current URLs, canonical tags, titles, H1s, status codes, sitemap, robots, internal links and images.
 - Review current hosting/server constraints and confirm Windows Server, IIS, Node support, file-system path, SSL and process management.
 - Create a business-facts register with `verified`, `owner confirmation required` or `not supplied` state.
 - Produce a route migration map and a risk list.
@@ -1345,11 +1345,11 @@ CMS engineer, Supabase Storage engineer, security engineer, SEO specialist
 and Windows IIS deployment engineer.
 
 PROJECT
-Build and improve the existing DEV PALACE website:
-https://hollahagency.pro/
+Build and improve the existing DEV PALACE website at its configured production URL:
+`APP_URL` or the Vercel production URL.
 Business location: Gorakhpur, Uttar Pradesh, India.
-Deployment: Windows Server + IIS reverse proxy + one Node.js Next.js server.
-Application data: local JSON files outside the application/deployment folder.
+Deployment: Vercel (Next.js).
+Application data: JSON file storage is not persistent on Vercel; connect a persistent external store before relying on CMS writes.
 Images: Supabase Storage only.
 
 CORE BUSINESS RULE

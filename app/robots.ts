@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { SITE_URL } from '@/config/site';
+import { getConfiguredSiteUrl, SITE_URL } from '@/config/site';
 import { SeoRepository } from '@/lib/server/jsonStore';
 
 export const dynamic = 'force-dynamic';
@@ -25,14 +25,17 @@ const AI_CRAWLERS = [
   'meta-externalagent',
 ];
 
-// Dynamic robots.txt driven by the CMS site URL
+// Prefer the deployment origin so crawlers never receive stale CMS domains.
 export default async function robots(): Promise<MetadataRoute.Robots> {
-  let siteUrl = SITE_URL;
-  try {
-    const seo = await SeoRepository.get();
-    siteUrl = seo.siteUrl.replace(/\/+$/, '');
-  } catch {
-    // fall back to the production domain
+  const deploymentSiteUrl = getConfiguredSiteUrl();
+  let siteUrl = deploymentSiteUrl ?? SITE_URL;
+  if (!deploymentSiteUrl) {
+    try {
+      const seo = await SeoRepository.get();
+      siteUrl = seo.siteUrl.replace(/\/+$/, '');
+    } catch {
+      // fall back to the configured site URL
+    }
   }
 
   return {
